@@ -1,0 +1,31 @@
+label,message
+Negative,I've lost patience with your service
+Negative,I feel really disappointed by the long wait
+Negative,I can't make it past the payment screen
+Negative,The connection keeps cutting out during meetings
+Negative,That suggestion made it worse
+Negative,I'm annoyed that the error is back
+Negative,The app stopped responding during checkout
+Negative,The code you sent didn't work
+Negative,My account is still locked after three attempts
+Negative,The website is down again
+Neutral,How can I see last month's payment
+Neutral,Could you tell me when the store opens
+Neutral,I'm using a laptop and a wireless mouse
+Neutral,Is there a way to download the receipt
+Neutral,Which email do I use to log in
+Neutral,Where is the option to start a refund
+Neutral,I want to check a ticket
+Neutral,Should I close the window first
+Neutral,Can I get help setting up the app
+Neutral,What happens if I restart the phone
+Positive,I'm relieved to have my account back
+Positive,That was a quick and helpful reply
+Positive,My order went through this time
+Positive,Looks like the problem is finally gone
+Positive,Great I can see the invoice now
+Positive,Your instructions worked on the first try
+Positive,I appreciate the fast response
+Positive,Brilliant the page is loading normally
+Positive,The service has been excellent today
+Positive,It's good to be back online

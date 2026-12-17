@@ -1,0 +1,217 @@
+label,message
+Negative,I'm really frustrated with this
+Negative,This is so frustrating
+Negative,I'm getting angry now
+Negative,I'm really annoyed by these delays
+Negative,What a terrible experience
+Negative,That is awful
+Negative,I hate this app
+Negative,This is the worst service ever
+Negative,I'm very disappointed
+Negative,The service is bad
+Negative,I'm upset and need help
+Negative,It's so annoying
+Negative,I'm tired of repeating this
+Negative,I'm fed up with the same problem
+Negative,Nothing works
+Negative,This is unacceptable
+Negative,This is ridiculous
+Negative,That didn't work
+Negative,It did not work
+Negative,Still not working
+Negative,It isn't working again
+Negative,That didn't help at all
+Negative,It is not fixed
+Negative,This is not helpful
+Negative,I'm not happy with the service
+Negative,The issue is not resolved
+Negative,Not good enough
+Negative,This has been a waste of time
+Negative,This is useless
+Negative,My Wi-Fi keeps dropping
+Negative,The internet keeps disconnecting
+Negative,The connection is painfully slow
+Negative,I can't connect to my Wi-Fi
+Negative,My router stopped working
+Negative,The app keeps crashing
+Negative,It crashes every time I open it
+Negative,My screen is frozen again
+Negative,The app won't load
+Negative,I'm stuck on the login screen
+Negative,I can't sign in
+Negative,I cannot access my account
+Negative,My account is locked again
+Negative,My password reset link is broken
+Negative,My payment failed
+Negative,My card was declined twice
+Negative,You charged me twice
+Negative,I'm still waiting for my refund
+Negative,The checkout is broken
+Negative,I have been waiting for hours
+Negative,No one has helped me
+Negative,It failed again
+Negative,The problem is back
+Negative,I'm having the same problem again
+Negative,The error keeps coming back
+Negative,Thanks but it's still broken
+Negative,Great now it is even worse
+Negative,I'm frustrated that the app is so slow
+Negative,This is a nightmare
+Negative,Still no luck
+Negative,Why does this keep happening
+Negative,The internet is down
+Negative,My service is down again
+Negative,The app crashes on startup
+Negative,My phone crashes constantly
+Negative,My login code never came
+Negative,I never received my purchase
+Negative,My payment was rejected
+Negative,I am unhappy with this
+Negative,It doesn't work anymore
+Negative,My connection drops every few minutes
+Negative,I'm sick of this problem
+Negative,That was a horrible experience
+Neutral,Hello
+Neutral,Hi there
+Neutral,Good morning
+Neutral,I need help
+Neutral,Can you help me
+Neutral,I have a question about my account
+Neutral,Can I speak to support
+Neutral,Please explain the next step
+Neutral,What should I do next
+Neutral,What are my options
+Neutral,How do I change my password
+Neutral,Where do I sign in
+Neutral,How do I reset my password
+Neutral,Please send me a reset link
+Neutral,I would like to update my email
+Neutral,Where can I find account settings
+Neutral,I use a new device
+Neutral,Can I change the login email
+Neutral,Is there a verification code
+Neutral,How can I connect to Wi-Fi
+Neutral,Where are the network settings
+Neutral,Is the Wi-Fi working in this area
+Neutral,How do I restart my router
+Neutral,I am using a wireless connection
+Neutral,Please check my internet speed
+Neutral,What is the Wi-Fi password
+Neutral,How do I update the app
+Neutral,Is there a new app version
+Neutral,Which devices are supported
+Neutral,I am using the mobile app
+Neutral,Is it possible to reinstall the app
+Neutral,I have version two installed
+Neutral,What time does maintenance start
+Neutral,How do I make a payment
+Neutral,Where is my invoice
+Neutral,Can I get a receipt
+Neutral,When will my refund arrive
+Neutral,Could you check my payment status
+Neutral,What payment methods are available
+Neutral,I need a copy of my bill
+Neutral,Please check the transaction
+Neutral,Where do I enter my card details
+Neutral,I want to change my billing address
+Neutral,What is the status of my ticket
+Neutral,Can you check my order
+Neutral,How long does it usually take
+Neutral,Can you repeat that
+Neutral,Let me check
+Neutral,Okay
+Neutral,I will try that
+Neutral,Give me a moment please
+Neutral,I have not tried that yet
+Neutral,I'm not sure
+Neutral,Can you clarify what that means
+Neutral,Is it fixed yet
+Neutral,I restarted my phone
+Neutral,I am on the sign in page
+Neutral,What does this error mean
+Neutral,Try another fix
+Neutral,I need to talk to someone
+Neutral,I have an issue with sign in
+Neutral,I have a question about the app
+Neutral,Can you tell me if there is an outage
+Neutral,I am calling about an issue
+Neutral,Can I see a list of transactions
+Neutral,I need information on payments
+Neutral,Could you please look into this
+Neutral,Could you confirm the email address
+Neutral,Is the refund pending
+Neutral,When does the next release come out
+Neutral,Do I need to update anything
+Neutral,Hello I have a request
+Positive,Thank you
+Positive,Thanks
+Positive,Thanks for the help
+Positive,Thank you so much
+Positive,That was really helpful
+Positive,I appreciate your help
+Positive,You have been very helpful
+Positive,I'm so happy with the service
+Positive,Excellent support
+Positive,That was great
+Positive,Awesome
+Positive,Perfect
+Positive,Fantastic service
+Positive,You are amazing
+Positive,I'm very satisfied
+Positive,Wonderful experience
+Positive,I love this app
+Positive,I'm relieved
+Positive,This is so much better
+Positive,That was easy
+Positive,Great job
+Positive,Good service
+Positive,That worked
+Positive,It worked
+Positive,That fixed it
+Positive,Fixed
+Positive,Resolved
+Positive,Problem solved
+Positive,It's working now
+Positive,Everything works perfectly
+Positive,That did the trick
+Positive,The issue is resolved
+Positive,It's all good now
+Positive,It works again
+Positive,It finally worked
+Positive,That helped a lot
+Positive,Exactly what I needed
+Positive,Thanks for fixing this so quickly
+Positive,You saved my day
+Positive,I can sign in now
+Positive,I got back into my account
+Positive,The password reset worked
+Positive,I have access again
+Positive,The payment went through
+Positive,My transaction was successful
+Positive,I got my refund thanks
+Positive,Thanks for sorting out the billing problem
+Positive,The Wi-Fi is stable now
+Positive,The internet works perfectly again
+Positive,The connection is fast now
+Positive,Restarting the router fixed it
+Positive,The app is working again
+Positive,The app stopped crashing
+Positive,No more crashes
+Positive,The update solved my problem
+Positive,It is not crashing anymore
+Positive,I'm no longer getting the error
+Positive,All sorted thanks
+Positive,It's running smoothly
+Positive,That solution was perfect
+Positive,The login was successful
+Positive,Payment successful
+Positive,Yes I can connect again
+Positive,The network is stable
+Positive,The connection feels fast and reliable
+Positive,Glad it's sorted out
+Positive,The error is gone
+Positive,That advice was spot on
+Positive,I'm back online now
+Positive,Thanks for the quick response
+Positive,Great work on the new version
+Positive,Love the new design

@@ -1,0 +1,37 @@
+label,message
+Negative,I'm frustrated because my card was declined
+Negative,This connection drops every hour and it is annoying
+Negative,Why is my order still stuck
+Negative,Your last suggestion didn't help
+Negative,My app crashes again after the update
+Negative,This is not working for me
+Negative,I'm not satisfied with this answer
+Negative,My payment failed for the third time
+Negative,This slow internet is driving me crazy
+Negative,The reset email never arrived
+Negative,It's ridiculous that I cannot log in
+Negative,I've been waiting since yesterday
+Neutral,Can you explain how to get an invoice
+Neutral,Which version am I using
+Neutral,How can I update my card
+Neutral,I have a question about billing
+Neutral,Please show me where to sign in
+Neutral,Could you send the link again
+Neutral,Is my refund on the way
+Neutral,How long will this update take
+Neutral,Where can I check for an outage
+Neutral,I'm using an Android phone
+Neutral,Does the router need an update
+Neutral,Can I speak with a person
+Positive,Your explanation was very helpful
+Positive,Thanks for getting me back online
+Positive,Everything is working again now
+Positive,Awesome the app opens again
+Positive,My payment was successful this time
+Positive,Excellent that solved my login problem
+Positive,Much better after restarting
+Positive,I love how fast the connection is
+Positive,Thank you for resolving my ticket
+Positive,The Wi-Fi has been stable all morning
+Positive,I'm glad the refund arrived
+Positive,Happy to report the crash is gone

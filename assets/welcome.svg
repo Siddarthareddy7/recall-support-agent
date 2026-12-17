@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" fill="none">
+  <defs>
+    <linearGradient id="chat" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#34c5ab"/><stop offset=".56" stop-color="#109e90"/><stop offset="1" stop-color="#007972"/>
+    </linearGradient>
+    <linearGradient id="paper" x1=".25" y1="0" x2=".75" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#effffb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8ee2ce"/><stop offset=".85" stop-color="#067d73"/>
+    </linearGradient>
+    <filter id="shade" x="-60%" y="-60%" width="230%" height="240%">
+      <feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#13564e" flood-opacity=".16"/>
+    </filter>
+    <path id="spark" d="M0 -13C2 -4 4 -2 13 0C4 2 2 4 0 13C-2 4 -4 2 -13 0C-4 -2 -2 -4 0 -13Z"/>
+    <path id="bubble" d="M25 0H100Q126 0 126 26V61Q126 87 100 87H54L26 107Q20 111 21 102L23 87Q0 86 0 61V26Q0 0 25 0Z"/>
+  </defs>
+  <g stroke="#79bfb1" stroke-opacity=".38">
+    <circle cx="156" cy="102" r="84"/>
+    <circle cx="156" cy="102" r="107" stroke-dasharray="3 6"/>
+    <ellipse cx="156" cy="102" rx="144" ry="44" transform="rotate(-28 156 102)"/>
+  </g>
+  <g fill="#65c6af">
+    <circle cx="79" cy="69" r="4"/><circle cx="233" cy="134" r="4"/>
+    <circle cx="53" cy="128" r="3"/><circle cx="223" cy="19" r="2.8"/>
+  </g>
+  <g transform="translate(75 59) rotate(-10 63 45)" filter="url(#shade)">
+    <use href="#bubble" y="4" fill="#04786f"/>
+    <use href="#bubble" fill="url(#chat)" stroke="url(#edge)" stroke-width="1.5"/>
+    <g fill="#fff"><circle cx="36" cy="44" r="7"/><circle cx="61" cy="44" r="7"/><circle cx="86" cy="44" r="7"/></g>
+  </g>
+  <g transform="translate(178 34) rotate(11 38 32)" filter="url(#shade)">
+    <path d="M17 0H57Q75 0 75 18V42Q75 56 63 59L65 70Q66 76 61 72L43 60H17Q0 60 0 43V17Q0 0 17 0Z" fill="url(#paper)" stroke="#fff" stroke-width="2"/>
+    <use href="#spark" transform="translate(35 31) scale(1.38)" fill="#138d80"/>
+    <use href="#spark" transform="translate(52 16) scale(.48)" fill="#44ba9f"/>
+  </g>
+  <use href="#spark" transform="translate(59 43) scale(.86)" fill="#29ad98"/>
+  <use href="#spark" transform="translate(221 163)" fill="#e7a33e"/>
+  <use href="#spark" transform="translate(256 127) scale(.58)" fill="#fff"/>
+  <circle cx="42" cy="95" r="4" fill="#efbe72"/>
+</svg>
